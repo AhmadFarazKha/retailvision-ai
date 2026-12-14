@@ -1,0 +1,5 @@
+# RetailVision AI — lightweight CPU inference stack (no PyTorch required)
+numpy>=1.26,<3
+opencv-python-headless>=4.9
+onnxruntime>=1.17
+Pillow>=10

@@ -1,0 +1,12 @@
+# RetailVision AI — example configuration (CLI flags override these values)
+model_path: models/buildvision-hazards-v0.3.onnx
+person_class_id: 0          # Person class index in the model output
+conf_threshold: 0.35
+input_size: 640
+frame_stride: 1             # analyse every Nth video frame (CPU saving)
+line_y_rel: 0.65            # entry/exit line, relative frame height
+zones_rel:                  # name: [x1, y1, x2, y2] relative coordinates
+  entrance: [0.0, 0.65, 1.0, 1.0]
+  left_aisle: [0.0, 0.25, 0.4, 0.65]
+  right_aisle: [0.6, 0.25, 1.0, 0.65]
+  checkout: [0.4, 0.25, 0.6, 0.65]

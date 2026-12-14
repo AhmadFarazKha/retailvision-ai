@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retailvision-ai"
+version = "0.1.0"
+description = "Real-time people counting, multi-object tracking, entry/exit counting, zone dwell time and footfall heatmaps for retail video analytics (YOLO ONNX + OpenCV, CPU-friendly)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "AGPL-3.0" }
+authors = [{ name = "Ahmad Faraz Khan" }]
+dependencies = ["numpy>=1.26,<3", "opencv-python-headless>=4.9", "onnxruntime>=1.17"]
+
+[project.scripts]
+retailvision = "retailvision.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
